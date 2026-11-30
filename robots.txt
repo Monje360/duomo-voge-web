@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /_build/
 
-Sitemap: https://voge.duomomotor.com/sitemap.xml
+Sitemap: https://vogemadridsur.com/sitemap.xml
