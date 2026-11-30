@@ -17,7 +17,7 @@ TODAY = datetime.date.today().isoformat()
 MARCA = "Voge"
 
 # ------------------------------------------------------------------ DATOS
-SITE = "https://vogemadridsur.com"
+SITE = "https://voge.duomomotor.com"
 NEGOCIO = {
     "nombre": "Voge Madrid Sur · Duomo Motor Bikes",
     "razon": "DUOMO MOTOR BIKES S.L.",
@@ -247,7 +247,7 @@ def footer():
         </address>
       </div>
     </div>
-    <div class="wrap footer-brands"><span>Duomo Motor Bikes, concesionario oficial multimarca en Móstoles:</span> <a href="https://duomomotor.com/">Duomo Motor Bikes</a> · <a href="https://suzukimadridsur.com/">Suzuki</a> · <a href="https://zontesmadridsur.com/">Zontes</a> · <a href="https://royalenfieldmadridsur.com/">Royal Enfield</a></div>
+    <div class="wrap footer-brands"><span>Duomo Motor Bikes, concesionario oficial multimarca en Móstoles:</span> <a href="https://duomomotor.com/">Duomo Motor Bikes</a> · <a href="https://suzuki.duomomotor.com/">Suzuki</a> · <a href="https://zontesmadridsur.com/">Zontes</a> · <a href="https://royalenfield.duomomotor.com/">Royal Enfield</a></div>
     <div class="wrap footer-bottom">
       <span>© <span id="year">{datetime.date.today().year}</span> {NEGOCIO["razon"]}. Todos los derechos reservados.</span>
       <span><a href="/aviso-legal/">Aviso Legal</a> · <a href="/politicas-de-cookies/">Políticas de Cookies</a> · <a href="/politicas-de-privacidad/">Políticas de Privacidad</a></span>

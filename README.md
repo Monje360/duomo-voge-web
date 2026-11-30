@@ -1,6 +1,6 @@
 # Voge Madrid Sur · Duomo Motor Bikes
 
-Web estática de vogemadridsur.com (Móstoles y Getafe).
+Web estática de voge.duomomotor.com (Móstoles y Getafe).
 
 - Generar: `python3 _build/generar.py` (lee `_build/modelos.json`).
 - Despliegue: Vercel (cleanUrls).

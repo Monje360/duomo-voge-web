@@ -8,10 +8,10 @@
       "has": [
         {
           "type": "host",
-          "value": "voge.duomomotor.com"
+          "value": "vogemadridsur.com"
         }
       ],
-      "destination": "https://vogemadridsur.com/$1",
+      "destination": "https://voge.duomomotor.com/$1",
       "permanent": true
     },
     {
@@ -19,10 +19,10 @@
       "has": [
         {
           "type": "host",
-          "value": "www.voge.duomomotor.com"
+          "value": "www.vogemadridsur.com"
         }
       ],
-      "destination": "https://vogemadridsur.com/$1",
+      "destination": "https://voge.duomomotor.com/$1",
       "permanent": true
     },
     {
