@@ -4,25 +4,25 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "voge.duomomotor.com"
         }
       ],
-      "destination": "https://vogemadridsur.com/:path*",
+      "destination": "https://vogemadridsur.com/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.voge.duomomotor.com"
         }
       ],
-      "destination": "https://vogemadridsur.com/:path*",
+      "destination": "https://vogemadridsur.com/$1",
       "permanent": true
     },
     {
