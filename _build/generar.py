@@ -139,8 +139,8 @@ DEALER_GETAFE = {
 # ------------------------------------------------------------------ PLANTILLA
 def head(title, desc, path, og_img="/assets/img/og/voge-madrid-sur.jpg", ld=(), noindex=False, preload=None):
     # SEO: títulos ≤ 62 y descripciones ≤ 158 caracteres (Google corta lo demás)
-    if len(title) > 62 and " | " in title: title = title.rsplit(" | ", 1)[0]
-    if len(title) > 62 and " · " in title: title = title.rsplit(" · ", 1)[0]
+    if len(title) > 60 and " | " in title: title = title.rsplit(" | ", 1)[0]
+    if len(title) > 60 and " · " in title: title = title.rsplit(" · ", 1)[0]
     if len(desc) > 158:
         _c = desc[:158]; _p = _c.rfind(". ")
         desc = _c[:_p + 1] if _p > 90 else _c.rsplit(" ", 1)[0].rstrip(",;:") + "…"
@@ -615,7 +615,7 @@ def blog_rerender(tpl, posts):
         fills = json.load(open(fp, encoding="utf-8"))
         fills["%%RELACIONADOS%%"] = blog_relacionados(p, posts)
         _t = html.unescape(fills.get("%%TITLE%%", ""))
-        if len(_t) > 62 and " | " in _t: fills["%%TITLE%%"] = e(_t.rsplit(" | ", 1)[0])
+        if len(_t) > 60 and " | " in _t: fills["%%TITLE%%"] = e(_t.rsplit(" | ", 1)[0])
         fills["%%CTA_BAND%%"] = band
         html_ = tpl
         for k, v in fills.items(): html_ = html_.replace(k, v)
@@ -640,6 +640,7 @@ def page_blog():
     print("artículos regenerados:", blog_rerender(tpl_art, posts))
 
 # ------------------------------------------------------------------ HOME
+
 def page_home():
     counts = {c["name"]: sum(1 for m in M if m["cat"] == c["name"]) for c in CATS}
     tiles = "".join(f"""<a class="cattile reveal{' reveal-d1' if i % 2 else ''}" href="{cat_url(c)}">
@@ -653,8 +654,8 @@ def page_home():
                 ("Voge 900 DSX", "Combina tecnología de punta, un diseño y un precio increíblemente competitivo, que incorpora nuevas características diseñadas para maximizar tu experiencia de conducción.", "900dsx")]
     slides = "".join(f'''<div class="hero__slide{" is-active" if i == 0 else ""}"><img src="/assets/img/hero/concesionario-voge-madrid-sur-{i+1}.webp" alt="" width="1366" height="911"{"" if i == 0 else ' loading="lazy"'}></div>''' for i in range(3))
     textos = "".join(f'''<div class="hero__txt{" is-active" if i == 0 else ""}" data-slide="{i}"{"" if i == 0 else " hidden"}>
-          <span class="eyebrow">Voge Madrid Sur</span>
-          {"<h1>" if i == 0 else "<h2 class=\'h1\'>"}{t}{"</h1>" if i == 0 else "</h2>"}
+          {'<h1 class="eyebrow">Concesionario oficial Voge en Madrid Sur</h1>' if i == 0 else '<span class="eyebrow">Voge Madrid Sur</span>'}
+          <h2 class="h1">{t}</h2>
           <p class="lead">{d}</p>
           <div class="hero__actions"><a class="btn btn--primary" href="/modelo/{sl}/">Más información</a><a class="btn btn--ghost-light" href="/solicitud-de-prueba/?modelo={quote(mm(sl)['name'])}">Solicita una prueba</a></div>
         </div>''' for i, (t, d, sl) in enumerate(hero_txt))
@@ -727,8 +728,8 @@ def page_home():
   </section>
   {cta_band()}
 """
-    write("/", head("Voge Madrid Sur · Concesionario oficial en Móstoles y Getafe",
-                    f"Concesionarios oficiales Voge en Móstoles y Getafe. Toda la gama Voge: scooters, naked y adventure, desde {eur(precio_min())}. Solicita tu prueba.",
+    write("/", head("Motos Voge Madrid · Concesionario en Móstoles y Getafe",
+                    f"Concesionario oficial de motos Voge en Madrid Sur, con tiendas en Móstoles y Getafe. Scooters, naked y trail Voge desde {eur(precio_min())}. Pide tu prueba.",
                     "/", ld=ld, preload="/assets/img/hero/concesionario-voge-madrid-sur-1.webp") + header("inicio") + body + footer())
 
 # ------------------------------------------------------------------ MODELO
@@ -902,7 +903,7 @@ def page_cat(c):
   <section class="section"><div class="wrap"><div class="hero__actions" style="justify-content:center">{others}</div></div></section>
   {cta_band()}
 """
-    write(url, head(f"{c['plural']} Voge · Motos Voge Madrid Sur", f"{c['corto']}. {len(ms)} modelos Voge {c['name'].lower()} desde {eur(pmin)} en Voge Móstoles y Voge Getafe.", url, ld=ld) + header("modelos") + body + footer())
+    write(url, head(c["title"], c["meta"], url, ld=ld) + header("modelos") + body + footer())
 
 # ------------------------------------------------------------------ FORMULARIOS
 def model_select():
@@ -1023,7 +1024,7 @@ def page_form(tipo):
   </section>
 """
     title = "Solicitud de prueba · Motos Voge Madrid Sur" if prueba else "Contacto · Motos Voge Madrid Sur"
-    meta = ("Prueba tu nueva Voge en Voge Móstoles o Voge Getafe. Elige el modelo y te confirmamos día y hora."
+    meta = ("Pide una prueba de cualquier moto Voge en nuestros concesionarios de Móstoles o Getafe. Elige el modelo y te confirmamos día y hora sin compromiso."
             if prueba else f"Contacta con Voge Madrid Sur: Voge Móstoles ({NEGOCIO['tel']}) y Voge Getafe ({GETAFE['tel']}). Formulario, direcciones y horario.")
     write(url, head(title, meta, url, ld=[crumbs_ld(crumbs), contact_ld, DEALER, DEALER_GETAFE]) + header("contacto" if not prueba else "") + body + footer())
 
@@ -1061,7 +1062,7 @@ def page_concesionarios():
   <section class="section section--alt" id="puntos"><div class="wrap">{visit_block("Puntos de venta")}</div></section>
   {cta_band("Prueba la tuya", "Reserva tu prueba en Voge Móstoles o Voge Getafe y te confirmamos día y hora.")}
 """
-    write(url, head("Concesionario Voge Madrid Sur · Motos Voge Madrid Sur",
+    write(url, head("Concesionario Voge en Madrid Sur: Móstoles y Getafe",
                     "Voge Madrid Sur, tu concesionario de confianza en Móstoles y Getafe: taller propio, servicio postventa, recambios originales y un equipo humano especializado.",
                     url, ld=[DEALER, DEALER_GETAFE, crumbs_ld(crumbs)]) + header("concesionario") + body + footer())
 

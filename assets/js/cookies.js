@@ -17,7 +17,7 @@
   bar.innerHTML =
     '<div class="cookie-bar__inner">' +
       '<p class="cookie-bar__txt">Usamos cookies propias y de terceros para el funcionamiento de la web y, con tu permiso, para analítica. ' +
-        'Puedes aceptarlas, rechazarlas o consultar más en nuestra <a href="/politica-de-cookies/">Política de cookies</a>.</p>' +
+        'Puedes aceptarlas, rechazarlas o consultar más en nuestra <a href="/politicas-de-cookies/">Política de cookies</a>.</p>' +
       '<div class="cookie-bar__btns">' +
         '<button class="btn btn--ghost cookie-bar__reject" type="button">Rechazar</button>' +
         '<button class="btn btn--primary cookie-bar__accept" type="button">Aceptar</button>' +
