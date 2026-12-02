@@ -17,6 +17,7 @@
 ## Gama Voge (PVP con IVA)
 - [Voge SR16 Air](https://voge.duomomotor.com/modelo/sr16-air/): scooters, 124,8 cc, 10,9 CV, 2.192 €
 - [Voge SR16](https://voge.duomomotor.com/modelo/sr16/): scooters, 124,9 cc, 11,5 CV, 2.688 €
+- [Voge SR125GTS](https://voge.duomomotor.com/modelo/sr125gts/): scooters, 124,8 cc, 13 CV, 3.088 €
 - [Voge SR1](https://voge.duomomotor.com/modelo/sr1/): scooters, 124,9 cc, 11,5 CV, 2.792 €
 - [Voge SR1 ADV](https://voge.duomomotor.com/modelo/sr1-adv/): scooters, 124,9 cc, 11,5 CV, 2.992 €
 - [Voge SR3](https://voge.duomomotor.com/modelo/sr3/): scooters, 244,3 cc, 25,5 CV, 3.992 €
@@ -28,6 +29,7 @@
 - [Voge 300 RALLY](https://voge.duomomotor.com/modelo/300-rally/): adventure, 292 cc, 28,5 CV, 3.792 €
 - [Voge 525DSX](https://voge.duomomotor.com/modelo/525dsx/): adventure, 494 cc, 47,6 CV, 5.392 €
 - [Voge 625DSX](https://voge.duomomotor.com/modelo/625dsx/): adventure, 581 cc, 64 CV, 6.592 €
+- [Voge 625DSX ES](https://voge.duomomotor.com/modelo/625dsx-es/): adventure, 581 cc, 64 CV, 6.992 €
 - [Voge DS800 RALLY](https://voge.duomomotor.com/modelo/ds800-rally/): adventure, 798 cc, 95 CV, 7.888 €
 - [Voge 900DSX](https://voge.duomomotor.com/modelo/900dsx/): adventure, 895 cc, 95 CV, 9.192 €
 

@@ -291,6 +291,131 @@
   "wpUrl": "https://voge.duomomotor.com/modelo/sr16/"
  },
  {
+  "slug": "sr125gts",
+  "name": "SR125GTS",
+  "cat": "Scooters",
+  "catSlug": "scooters",
+  "cc": "124,8",
+  "cv": "13",
+  "nm": "11,5",
+  "ccNum": 124.8,
+  "license": "A1",
+  "price": 3088,
+  "pvp": null,
+  "promo": false,
+  "nueva": true,
+  "main": "assets/img/modelos/sr125gts/voge-sr125gts.webp",
+  "mw": 1164,
+  "mh": 776,
+  "og": "assets/img/og/voge-sr125gts.jpg",
+  "colors": [
+   {
+    "name": "Negro",
+    "imgs": [
+     {
+      "img": "assets/img/modelos/sr125gts/voge-sr125gts-negro-1.webp",
+      "w": 1024,
+      "h": 683
+     }
+    ]
+   },
+   {
+    "name": "Gris",
+    "imgs": [
+     {
+      "img": "assets/img/modelos/sr125gts/voge-sr125gts-gris-1.webp",
+      "w": 1024,
+      "h": 683
+     }
+    ]
+   }
+  ],
+  "blocks": [
+   {
+    "h": "Voge SR125GTS: El lado más deportivo de Voge en formato scooter",
+    "p": [
+     "El nuevo Voge SR125GTS llega para convertirse en el scooter más deportivo de la gama de Voge. Un modelo que combina un diseño dinámico y de marcada personalidad con la versatilidad, el confort y la practicidad de un scooter GT."
+    ],
+    "img": "assets/img/modelos/sr125gts/voge-sr125gts-bloque-1.webp",
+    "w": 1200,
+    "h_": 900
+   },
+   {
+    "h": "Potencia, tecnología y confort",
+    "p": [
+     "El Voge SR125GTS combina un carácter deportivo con todo lo necesario para disfrutar de cada trayecto. Su motor de 124,8 cc y 4 válvulas ofrece una respuesta ágil y equilibrada, perfecta para desenvolverse con soltura en ciudad y afrontar con confianza desplazamientos por carretera.",
+     "A este conjunto se suma un equipamiento de alto nivel, con elementos como el ABS, el control de tracción TCS, cámara frontal integrada y el sistema Keyless, junto a soluciones de confort como los puños y el asiento calefactables. Todo ello convierte al SR125GTS en un scooter pensado para disfrutar de la conducción sin renunciar a la comodidad y la practicidad del día a día."
+    ],
+    "img": "assets/img/modelos/sr125gts/voge-sr125gts-bloque-2.webp",
+    "w": 1200,
+    "h_": 900
+   },
+   {
+    "h": "Una combinación de estilo y prestaciones",
+    "p": [
+     "El Voge SR125GTS representa la interpretación más deportiva de Voge dentro de su gama de scooters. Sus líneas dinámicas, sus proporciones compactas y sus diferentes elementos de diseño buscan transmitir una imagen más deportiva sin renunciar al carácter elegante y cuidado que caracteriza a la marca.",
+     "Con 13 CV de potencia y 11,5 Nm de par máximo, ofrece unas grandes prestaciones dentro de su categoría. La combinación de una rueda delantera de 14 pulgadas y una trasera de 13, junto con el doble amortiguador trasero regulable en precarga, busca ofrecer un buen equilibrio entre estabilidad y agilidad durante la conducción.",
+     "La tecnología también cobra protagonismo a través de su pantalla LCD a color, que reúne toda la información necesaria para la conducción e incorpora funciones de conectividad y navegación Turn by Turn. Por su parte, la iluminación Full LED destaca por una cuidada firma lumínica que acentúa la personalidad y el carácter deportivo del scooter."
+    ],
+    "img": "assets/img/modelos/sr125gts/voge-sr125gts-bloque-3.webp",
+    "w": 1200,
+    "h_": 900
+   },
+   {
+    "h": "Deportivo cuando lo buscas. GT cuando lo necesitas.",
+    "p": [
+     "El Voge SR125GTS está pensado para adaptarse a diferentes tipos de trayecto. Sus dimensiones contenidas y su configuración permiten desenvolverse con facilidad en el día a día, mientras que su parabrisas, asiento y espacio para el pasajero aportan el confort necesario cuando el recorrido se alarga.",
+     "La practicidad también está presente en cada detalle, con espacio bajo el asiento para un casco integral, parrilla trasera de aluminio preparada para un baúl, gancho portabultos y doble toma USB. Una combinación que permite disfrutar de su carácter más deportivo sin renunciar a la funcionalidad que se espera de un scooter.",
+     "Disponible en Black y Stellar Grey."
+    ],
+    "img": "assets/img/modelos/sr125gts/voge-sr125gts-bloque-4.webp",
+    "w": 1200,
+    "h_": 900
+   }
+  ],
+  "equipTitle": "Equipamiento para tu SR125GTS",
+  "equip": [
+   {
+    "title": "Motor",
+    "text": "Monocilíndrico de 124,8 cc con refrigeración líquida, 4 válvulas e inyección electrónica. Entrega 13 CV y 11,5 Nm, con cambio automático por variador continuo y homologación Euro 5+.",
+    "img": ""
+   },
+   {
+    "title": "Frenos y seguridad",
+    "text": "Disco delantero de 240 mm con pinza de 2 pistones y disco trasero de 220 mm, con ABS de doble canal, control de tracción TCS y alerta de frenada de emergencia ESS.",
+    "img": ""
+   },
+   {
+    "title": "Suspensiones y llantas",
+    "text": "Horquilla telescópica delante y doble amortiguador trasero regulable en precarga. Llantas de aleación con neumáticos 110/70-14 delante y 130/70-13 detrás.",
+    "img": ""
+   },
+   {
+    "title": "Tecnología y conectividad",
+    "text": "Pantalla LCD a color con conectividad, aviso de llamadas y navegación Turn by Turn. Incorpora cámara frontal, arranque Keyless con dos mandos a distancia y arranque silencioso.",
+    "img": ""
+   },
+   {
+    "title": "Confort",
+    "text": "Puños y asiento calefactables, parabrisas, estriberas y asiento para pasajero, y tomas USB tipo A y C para cargar el móvil en marcha.",
+    "img": ""
+   },
+   {
+    "title": "Capacidad y practicidad",
+    "text": "Compartimento bajo el asiento para un casco integral, parrilla de aluminio y gancho portabultos. Depósito de 9 litros, peso en orden de marcha de 136 kg y asiento a 775 mm.",
+    "img": ""
+   },
+   {
+    "title": "Iluminación",
+    "text": "Alumbrado Full LED delante y detrás para ver y ser visto en ciudad y carretera.",
+    "img": ""
+   }
+  ],
+  "gallery": [],
+  "manual": "",
+  "wpUrl": "https://vogespain.es/modelos/sr125gts/"
+ },
+ {
   "slug": "sr1",
   "name": "SR1",
   "cat": "Scooters",
@@ -2506,6 +2631,210 @@
   ],
   "manual": "manuales/manual-voge-625-dsx-euro-5.pdf",
   "wpUrl": "https://voge.duomomotor.com/modelo/625dsx/"
+ },
+ {
+  "slug": "625dsx-es",
+  "name": "625DSX ES",
+  "cat": "Adventure",
+  "catSlug": "adventure",
+  "cc": "581",
+  "cv": "64",
+  "nm": "57",
+  "ccNum": 581.0,
+  "license": "A",
+  "price": 6992,
+  "pvp": null,
+  "promo": false,
+  "nueva": true,
+  "main": "assets/img/modelos/625dsx-es/voge-625dsx-es.webp",
+  "mw": 1164,
+  "mh": 776,
+  "og": "assets/img/og/voge-625dsx-es.jpg",
+  "colors": [
+   {
+    "name": "Arena",
+    "imgs": [
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-arena-1.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-arena-2.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-arena-3.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-arena-4.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-arena-5.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-arena-6.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-arena-7.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-arena-8.webp",
+      "w": 1024,
+      "h": 683
+     }
+    ]
+   },
+   {
+    "name": "Negro",
+    "imgs": [
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-negro-1.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-negro-2.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-negro-3.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-negro-4.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-negro-5.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-negro-6.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-negro-7.webp",
+      "w": 1024,
+      "h": 683
+     },
+     {
+      "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-negro-8.webp",
+      "w": 1024,
+      "h": 683
+     }
+    ]
+   }
+  ],
+  "blocks": [
+   {
+    "h": "VOGE 625DSX ES. La aventura, ahora con suspensión electrónica",
+    "p": [
+     "Descubre la nueva VOGE 625DSX ES, una trail que lleva la tecnología un paso más allá. Con suspensión electrónica inteligente, ABS en curva y una nueva pantalla TFT con mirroring, combina versatilidad, confort y seguridad para disfrutar de cada ruta con un mayor nivel de control.",
+     "Disponible en dos exclusivos colores, Black y Desert Sand, y en versiones Full Power y Low Power, la Voge 625DSX ES está lista para ser tuya."
+    ],
+    "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-bloque-1.webp",
+    "w": 1200,
+    "h_": 900
+   },
+   {
+    "h": "Suspensión electrónica inteligente: adapta la moto a cada momento",
+    "p": [
+     "La gran protagonista de la VOGE 625DSX ES es su avanzada suspensión electrónica, capaz de adaptar su funcionamiento a las condiciones de conducción y a la carga de la motocicleta. Permite regular electrónicamente la precarga del amortiguador trasero y ajustar la compresión y la extensión de las suspensiones delantera y trasera para encontrar el equilibrio ideal entre confort, estabilidad y precisión. Una tecnología que mejora la respuesta de la moto en diferentes situaciones, desde los desplazamientos diarios hasta los viajes con pasajero y equipaje.",
+     "El sistema ofrece diferentes configuraciones de precarga y amortiguación para adaptar el comportamiento de la moto a las preferencias del piloto y al tipo de recorrido. Dispone de modos Confort, Sport y Personalizado, además de funciones de regulación adaptativa y anti-hundimiento, que ayudan a optimizar la estabilidad y controlar las transferencias de peso de la moto durante las aceleraciones y frenadas más fuertes."
+    ],
+    "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-bloque-2.webp",
+    "w": 1200,
+    "h_": 900
+   },
+   {
+    "h": "Una moto que se adapta a ti, kilómetro a kilómetro",
+    "p": [
+     "Su gestión inteligente detecta la carga y la velocidad de la motocicleta para ajustar la suspensión de forma proactiva, simplificando la conducción sin necesidad de intervenir constantemente en los reglajes. La precarga adaptativa también modifica automáticamente la altura según las condiciones de marcha con un rango de actuación de 25 mm (-10/+15 mm respecto a la altura estándar).",
+     "Al desconectar el encendido, la moto reduce su altura al mínimo situando el asiento a 825 mm. Al iniciar el recorrido, al superar los 5 km/h, desde la posición mínima se ajusta automáticamente hasta la altura programada y, en los modos compatibles, puede elevarla al aumentar la velocidad y reducirla cuando se aproxima una parada. Así, la 625DSX ES adapta su comportamiento a cada situación para ofrecer una conducción más cómoda, práctica y controlada."
+    ],
+    "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-bloque-3.webp",
+    "w": 1200,
+    "h_": 900
+   },
+   {
+    "h": "Más tecnología y seguridad en cada curva",
+    "p": [
+     "La nueva VOGE 625DSX ES incorpora una plataforma inercial IMU de seis ejes que permite gestionar el sistema de frenado teniendo en cuenta la inclinación de la motocicleta. Gracias al ABS en curva, el sistema contribuye a mantener el control durante la frenada incluso cuando la moto está inclinada, aportando un plus de seguridad en diferentes situaciones de conducción.",
+     "A esta evolución se suma una nueva pantalla TFT a color con conectividad para smartphone y función de mirroring, que permite visualizar contenido del teléfono en la instrumentación. Una interfaz moderna que mejora la experiencia a bordo y facilita el acceso a la información durante cada trayecto. Además, esta versión también estará disponible en configuración limitada a 35 kW, compatible con el permiso A2."
+    ],
+    "img": "assets/img/modelos/625dsx-es/voge-625dsx-es-bloque-4.webp",
+    "w": 1200,
+    "h_": 900
+   }
+  ],
+  "equipTitle": "Equipamiento para tu 625DSX ES",
+  "equip": [
+   {
+    "title": "Motor",
+    "text": "La VOGE 625DSX ES equipa un motor bicilíndrico en línea de 581 cc, con calado de 270°, doble árbol de levas DOHC y cuatro válvulas por cilindro. Desarrolla una potencia de 64 CV a 9.000 rpm y un par máximo de 57 Nm a 6.500 rpm, ofreciendo una respuesta contundente y progresiva tanto en carretera como en rutas de larga distancia. Sus dos modos de conducción, Estándar y Sport, permiten adaptar la respuesta del motor a las preferencias del piloto y a las condiciones del recorrido. También dispone de control de tracción desconectable.",
+    "img": ""
+   },
+   {
+    "title": "Suspensión electrónica",
+    "text": "La VOGE 625DSX ES incorpora una suspensión electrónica que permite regular la precarga trasera y ajustar la compresión y extensión de las suspensiones delantera y trasera. Ofrece cuatro configuraciones de precarga: un ocupante, dos ocupantes, dos ocupantes con equipaje y personalizado, con 20 niveles de ajuste en este último modo. La amortiguación dispone de tres modos: Confort, con un tarado más suave para absorber las irregularidades; Sport, con una respuesta más firme; y Personalizado, que permite regular por separado la extensión y compresión delantera y trasera, cada una con 20 niveles. El sistema también integra regulación adaptativa según la velocidad y una función anti-hundimiento que ayuda a mantener la moto más estable durante las aceleraciones y frenadas fuertes. Además, la precarga puede ajustarse automáticamente en función de la carga y la velocidad, adaptando la altura de la motocicleta para mejorar el confort, la estabilidad y la facilidad de maniobra.",
+    "img": ""
+   },
+   {
+    "title": "Frenos y seguridad",
+    "text": "El sistema de frenado equipa un doble disco delantero flotante de 298 mm, con pinzas Nissin de doble pistón, y un disco trasero de 240 mm. El ABS de doble canal incorpora ahora gestión en curva mediante una plataforma inercial IMU de seis ejes, que tiene en cuenta la inclinación de la motocicleta para mejorar el control durante las frenadas. El conjunto se completa con control de tracción desconectable, sensor de presión de neumáticos y sistema de alerta de frenada de emergencia.",
+    "img": ""
+   },
+   {
+    "title": "Llantas y neumáticos",
+    "text": "Las llantas de radios tubeless de 19 pulgadas delante y 17 detrás, equipadas con neumáticos Metzeler Tourance de uso mixto, ofrecen un buen equilibrio entre agarre y versatilidad. Una combinación pensada para disfrutar de la conducción sobre asfalto y afrontar escapadas por pistas y caminos.",
+    "img": ""
+   },
+   {
+    "title": "Iluminación y visibilidad",
+    "text": "El sistema de iluminación full LED garantiza una buena visibilidad tanto de día como de noche. Incluye luces diurnas DRL, faros antiniebla y faros auxiliares, además de una cámara frontal HD que permite registrar los recorridos y conservar imágenes de cada aventura.",
+    "img": ""
+   },
+   {
+    "title": "Electrónica e instrumentación",
+    "text": "La nueva pantalla TFT a color con conectividad para smartphone y función de mirroring aporta una imagen más moderna y tecnológica, facilitando el acceso a la información de conducción y a las funciones compatibles del teléfono. La instrumentación también permite acceder a los ajustes de la suspensión electrónica, seleccionar sus diferentes configuraciones y personalizar su funcionamiento. El equipamiento se completa con dos modos de conducción, control de tracción desconectable, sensor de presión de neumáticos y alerta de frenada de emergencia.",
+    "img": ""
+   },
+   {
+    "title": "Protección",
+    "text": "La VOGE 625DSX ES incorpora de serie paramanos, defensas de motor y un parabrisas regulable manualmente en dos posiciones, diseñado para mejorar la protección aerodinámica y adaptarse a las preferencias de cada piloto. También cuenta con caballete central para facilitar las operaciones habituales de estacionamiento y mantenimiento.",
+    "img": ""
+   },
+   {
+    "title": "Ergonomía y confort",
+    "text": "El asiento de doble altura está diseñado para ofrecer comodidad tanto al conductor como al pasajero, con amplios asideros que aportan un extra de seguridad. Los puños y el asiento del piloto son calefactables, lo que permite disfrutar de una mayor comodidad cuando bajan las temperaturas.",
+    "img": ""
+   },
+   {
+    "title": "Capacidad y practicidad",
+    "text": "Pensada para la aventura y el uso diario, la 625DSX ES cuenta con una capacidad de combustible de 17,6 litros, una parrilla portabultos de serie y la posibilidad de instalar un juego completo de maletas laterales y baúl desarrollados por Loboo. Además, incorpora tomas de corriente USB y de 12 V para cargar dispositivos electrónicos durante la marcha.",
+    "img": ""
+   }
+  ],
+  "gallery": [],
+  "manual": "",
+  "wpUrl": "https://vogespain.es/modelos/625-dsx-es/"
  },
  {
   "slug": "ds800-rally",

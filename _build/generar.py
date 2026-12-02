@@ -64,7 +64,7 @@ CATS = [
      "h1": "Scooters Voge en Madrid Sur",
      "title": "Scooters Voge SR16, SR1, SR4 y SR450X · Móstoles y Getafe",
      "meta": "Scooters Voge SR16, SR1, SR1 ADV, SR3, SR4 Radar y SR450X en Duomo Motor Bikes, concesionarios oficiales en Móstoles y Getafe. Precios y prueba sin compromiso.",
-     "intro": ["Los scooters Voge van desde los <b>125 cc</b> que puedes llevar con el carnet de coche (con tres años de antigüedad), como la <a href=\"/modelo/sr16/\">SR16</a>, la <a href=\"/modelo/sr1/\">SR1</a> o la <a href=\"/modelo/sr1-adv/\">SR1 ADV</a>, hasta la <a href=\"/modelo/sr3/\">SR3</a>, la <a href=\"/modelo/sr4-radar/\">SR4 Radar</a> con detección de ángulo muerto y la <a href=\"/modelo/sr450x/\">SR450X</a> para el carnet A2.",
+     "intro": ["Los scooters Voge van desde los <b>125 cc</b> que puedes llevar con el carnet de coche (con tres años de antigüedad), como la <a href=\"/modelo/sr16/\">SR16</a>, la <a href=\"/modelo/sr1/\">SR1</a>, la <a href=\"/modelo/sr1-adv/\">SR1 ADV</a> o el deportivo <a href=\"/modelo/sr125gts/\">SR125GTS</a>, hasta la <a href=\"/modelo/sr3/\">SR3</a>, la <a href=\"/modelo/sr4-radar/\">SR4 Radar</a> con detección de ángulo muerto y la <a href=\"/modelo/sr450x/\">SR450X</a> para el carnet A2.",
                "Si buscas dejar el coche para ir a trabajar a Madrid, aparcar sin dar vueltas o hacer escapadas los fines de semana, aquí tienes toda la gama con precios actualizados. Ven a verlos a Voge Móstoles o Voge Getafe."]},
     {"slug": "naked", "name": "Naked", "plural": "Naked", "img": "motos-voge-naked.webp",
      "corto": "Carácter directo, diseño minimalista y una respuesta dinámica que conecta piloto y máquina en cada aceleración",
@@ -78,7 +78,7 @@ CATS = [
      "h1": "Motos adventure y trail Voge en Madrid Sur",
      "title": "Motos trail Voge 300 Rally, 525DSX, 625DSX, 900DSX · Precios",
      "meta": "Motos trail y adventure Voge 300 Rally, 525DSX, 625DSX, DS800 Rally y 900DSX en Duomo Motor Bikes, Móstoles y Getafe. Precios, carnets A2 y A y prueba.",
-     "intro": ["La gama adventure de Voge cubre del carnet A2 al A: la <a href=\"/modelo/300-rally/\">300 Rally</a> y la <a href=\"/modelo/525dsx/\">525DSX</a> se llevan con el A2, y la <a href=\"/modelo/625dsx/\">625DSX</a>, la <a href=\"/modelo/ds800-rally/\">DS800 Rally</a> y la <a href=\"/modelo/900dsx/\">900DSX</a> suben a 64 y 95 CV para el carnet A.",
+     "intro": ["La gama adventure de Voge cubre del carnet A2 al A: la <a href=\"/modelo/300-rally/\">300 Rally</a> y la <a href=\"/modelo/525dsx/\">525DSX</a> se llevan con el A2, y la <a href=\"/modelo/625dsx/\">625DSX</a> (también en versión <a href=\"/modelo/625dsx-es/\">625DSX ES</a> con suspensión electrónica), la <a href=\"/modelo/ds800-rally/\">DS800 Rally</a> y la <a href=\"/modelo/900dsx/\">900DSX</a> suben a 64 y 95 CV para el carnet A.",
                "Son motos pensadas para viajar, hacer pistas y usarlas a diario. Te ayudamos a elegir la altura de asiento y la versión que mejor encaja contigo en Voge Móstoles o Voge Getafe."]},
 ]
 CAT = {c["name"]: c for c in CATS}
