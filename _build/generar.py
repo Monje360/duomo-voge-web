@@ -184,7 +184,6 @@ def head(title, desc, path, og_img="/assets/img/og/voge-madrid-sur.jpg", ld=(), 
 
 NAV = [("Inicio", "/", "inicio"), ("Modelos", "/#gama", "modelos"), ("Puntos de venta", "/concesionario-voge-madrid-sur/", "concesionario"),
        ("Blog", "/blog/", "blog"), ("Contacto", "/contacto/", "contacto")]
-WHATSAPP = "34613915505"; WHATSAPP_TXT = "613 91 55 05"
 
 def header(active=""):
     links = "".join(f'<a href="{u}"{" class=\"active\" aria-current=\"page\"" if k == active else ""}>{n}</a>' for n, u, k in NAV)
@@ -192,7 +191,7 @@ def header(active=""):
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <div class="topbar"><div class="wrap">
     <div class="topbar__info"><span>Concesionarios en Móstoles y Getafe</span></div>
-    <span class="topbar__tels"><a href="tel:{NEGOCIO["telIntl"]}">910 40 92 76</a> · <a href="tel:{GETAFE["telIntl"]}">{GETAFE["tel"]}</a> · <a href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener">WhatsApp {WHATSAPP_TXT}</a> · <a href="{NEGOCIO["instagram"]}" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a></span>
+    <span class="topbar__tels"><a href="tel:{NEGOCIO["telIntl"]}">910 40 92 76</a> · <a href="tel:{GETAFE["telIntl"]}">{GETAFE["tel"]}</a> · <a href="{NEGOCIO["instagram"]}" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a></span>
   </div></div>
   <header class="site-header">
     <div class="wrap nav">
@@ -237,7 +236,6 @@ def footer():
           <a href="tel:{NEGOCIO["telIntl"]}">910 40 92 76</a>
           <a href="{GETAFE["dir"]}" target="_blank" rel="noopener" style="margin-top:8px"><b>Voge Getafe</b><br>{e(GETAFE["calle"])}<br>{GETAFE["cp"]} {e(GETAFE["ciudad"])} (Madrid)</a>
           <a href="tel:{GETAFE["telIntl"]}">{GETAFE["tel"]}</a>
-          <a href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener">WhatsApp {WHATSAPP_TXT}</a>
           <a href="mailto:{NEGOCIO["email"]}">{NEGOCIO["email"]}</a>
           <a href="{NEGOCIO["instagram"]}" target="_blank" rel="noopener">{NEGOCIO["instagramUser"]}</a>
         </address>
@@ -1098,7 +1096,6 @@ def seo_files():
 - Voge Getafe: {DIR_GETAFE} · Tel. {GETAFE['tel']}
 - Email: {NEGOCIO['email']}
 - Horario (los dos): {NEGOCIO['horario']}
-- WhatsApp: 613 91 55 05
 
 ## Páginas principales
 - [Inicio]({SITE}/)
@@ -1133,7 +1130,7 @@ def _corta(t, n=230):
     return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
 _LICV = {"A1": "A1 o B (+3 años)", "A2": "A2", "A": "A"}
 def _fichas():
-    d = {"_site": {"wa": WHATSAPP, "priceNote": "PVP · IVA incluido"}}
+    d = {"_site": {"wa": "", "priceNote": "PVP · IVA incluido"}}
     for m in M:
         p = (m["blocks"][0]["p"][0] if m.get("blocks") and m["blocks"][0].get("p") else "")
         d[m["slug"]] = {"name": m["name"], "full": full(m), "cat": m["cat"], "url": model_url(m),
