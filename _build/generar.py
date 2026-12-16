@@ -183,7 +183,7 @@ def head(title, desc, path, og_img="/assets/img/og/voge-madrid-sur.jpg", ld=(), 
 </head>"""
 
 NAV = [("Inicio", "/", "inicio"), ("Modelos", "/#gama", "modelos"), ("Puntos de venta", "/concesionario-voge-madrid-sur/", "concesionario"),
-       ("Blog", "/blog/", "blog"), ("Contacto", "/contacto/", "contacto")]
+       ("Blog", "/blog/", "blog"), ("Cita de taller", "https://citas.duomomotor.com/", "cita-taller"), ("Contacto", "/contacto/", "contacto")]
 
 def header(active=""):
     links = "".join(f'<a href="{u}"{" class=\"active\" aria-current=\"page\"" if k == active else ""}>{n}</a>' for n, u, k in NAV)
