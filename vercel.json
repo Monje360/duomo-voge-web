@@ -8,6 +8,17 @@
       "has": [
         {
           "type": "host",
+          "value": "(?<sub>.*)\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://voge.duomomotor.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
           "value": "vogemadridsur.com"
         }
       ],
